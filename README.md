@@ -1,4 +1,4 @@
-# 🌸 CodeAlpha_IrisFlowerClassification (Pro Edition)
+# 🌸 CodeAlpha_IrisFlowerClassification 
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![scikit--learn](https://img.shields.io/badge/scikit--learn-ML-F7931E?logo=scikitlearn&logoColor=white)
