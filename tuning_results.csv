@@ -1,0 +1,6 @@
+Model,Best Params,CV Accuracy,Test Accuracy
+Logistic Regression,{'C': 10},0.9667,1.0
+Decision Tree,"{'max_depth': 3, 'min_samples_split': 2}",0.9583,0.9667
+Random Forest,"{'max_depth': 3, 'n_estimators': 100}",0.9583,0.9667
+K-Nearest Neighbors,"{'n_neighbors': 3, 'weights': 'uniform'}",0.9667,0.9333
+Support Vector Machine,"{'C': 0.1, 'gamma': 'scale', 'kernel': 'linear'}",0.975,0.9333
